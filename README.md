@@ -52,3 +52,7 @@ This is an unofficial hobby tool. It is not affiliated with NPCI, Jio, Airtel, V
 ## Licence
 
 See `LICENSE`.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me).
