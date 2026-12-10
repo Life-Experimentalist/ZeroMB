@@ -1,0 +1,12 @@
+# ZeroMB
+
+> ZeroMB is a small offline Android app that lets Indian prepaid users recharge a mobile data pack when they have no data left.
+
+It is made for Jio, Airtel, Vi and BSNL users. The app does not talk to the internet and holds no money. It opens the phone's normal dialer with the NPCI UPI 123PAY number and the key presses for a recharge already typed in. You press call and enter your UPI PIN through the voice menu.
+
+This is an unofficial hobby tool. It is not affiliated with NPCI, Jio, Airtel, Vi or BSNL.
+
+## Links
+
+- [Live site](https://0mb.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/ZeroMB)
